@@ -1,4 +1,7 @@
-"""Funniest One-Line Alarm Clock Review: entry."""
+"""Funniest One-Line Alarm Clock Review — make.fun entry.
+
+Writes the one-line review to entry.txt in the output directory.
+"""
 
 import os
 from pathlib import Path
